@@ -1,0 +1,148 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilecik Şehir ve Öğrenci Rehberi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- Sol Menü (Sidebar) -->
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <h1>Bilecik Rehberi</h1>
+                <span>Kuruluşun Şehri</span>
+            </div>
+
+            <nav class="nav-menu">
+
+                <a href="#anasayfa" class="nav-link active" data-target="anasayfa">
+                    Ana Sayfa
+                </a>
+                <a href="#universite" class="nav-link" data-target="universite">
+                    Üniversite
+                </a>
+                <a href="#otobusler" class="nav-link" data-target="otobusler">
+                    Otobüs Hatları
+                </a>
+                <a href="#kyk" class="nav-link" data-target="kyk">
+                    KYK Yurtları
+                </a>
+                <a href="#kulturel" class="nav-link" data-target="kulturel">
+                    Kültürel Mekanlar
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Bilecik'e yeni gelenler ve üniversite öğrencileri için pratik rehber.</p>
+            </div>
+        </aside>
+
+        <!-- Mobil Üst Çubuk -->
+        <header class="mobile-header">
+            <button id="menuToggle" aria-label="Menüyü Aç">☰</button>
+            <span>Bilecik Rehberi</span>
+        </header>
+
+        <!-- Ana İçerik Alanı -->
+        <main class="content">
+            <!-- ANA SAYFA -->
+            <section id="anasayfa" class="tab-section active">
+                <div class="hero-card">
+                    <span class="badge">Kuruluşun ve Kurtuluşun Şehri</span>
+                    <h2>Bilecik'e Hoş Geldiniz</h2>
+                    <p>
+                        Marmara, Karadeniz, İç Anadolu ve Ege bölgelerinin kesişim noktasında yer alan Bilecik,
+                        hem sakin öğrenci yaşamı hem de köklü tarihiyle öne çıkar. Bu rehberde şehir içi ulaşım
+                        hatlarını, KYK yurtlarının oda yapılarını ve mutlaka görmeniz gereken tarihi mekanları
+                        bir arada bulabilirsiniz.
+                    </p>
+                </div>
+
+                <div class="info-grid">
+                    <article class="card">
+                        <h3>Bilecik'in Tarihi Önemi</h3>
+                        <p>
+                            Bilecik, 1299 yılında Osmanlı Beyliği'nin temellerinin atıldığı topraklardır. Ertuğrul Gazi'nin
+                            Söğüt'ü yurt edinmesiyle başlayan süreç, Osman Gazi'nin Bilecik'i fethetmesi ve devletin ilk
+                            merkezlerinden biri yapmasıyla tarih sahnesine çıkmıştır.
+                        </p>
+                        <p>
+                            Sadece Osmanlı'nın kuruluşunda değil, Milli Mücadele döneminde de kritik bir rol oynayan şehir,
+                            İnönü Muharebeleri'ne ev sahipliği yaparak "Kuruluşun ve Kurtuluşun Şehri" unvanını almıştır.
+                        </p>
+                    </article>
+
+                    <article class="card highlight-card">
+                        <h3>Şeyh Edebali Kimdir?</h3>
+                        <p>
+                            Bilecik Şeyh Edebali Üniversitesi'ne adını veren <strong>Şeyh Edebali</strong> (1206–1326),
+                            Osmanlı Devleti'nin manevi kurucusu kabul edilen Ahi şeyhi, İslam alimi ve Osman Gazi'nin
+                            kayınpederidir.
+                        </p>
+                        <p>
+                            Bilecik'te kurduğu dergahla halkı ve yöneticileri irşat eden Edebali, adalet ve hoşgörü temelli
+                            devlet anlayışının mimarıdır. Osman Gazi'ye verdiği ünlü nasihat bugün hala şehrin ve
+                            üniversitenin temel felsefesini yansıtır:
+                        </p>
+                        <blockquote>
+                            "Ey oğul! İnsanı yaşat ki devlet yaşasın."
+                        </blockquote>
+                    </article>
+                </div>
+            </section>
+            <!-- ÜNİVERSİTE -->
+            <section id="universite" class="tab-section">
+                <div class="section-header">
+                    <h2>Bilecik Şeyh Edebali Üniversitesi (Ana Kampüs)</h2>
+                    <p>Ana kampüste yer alan fakülteler, ATM noktaları, spor alanları ve temel öğrenci imkanları.</p>
+                </div>
+
+                <div id="uniContent" class="card-grid"></div>
+            </section>
+            <!-- OTOBÜS HATLARI -->
+            <section id="otobusler" class="tab-section">
+                <div class="section-header">
+                    <h2>Şehir İçi Otobüs / Minibüs Hatları</h2>
+                    <p>Gitmek istediğiniz durağı veya yurdu (ör. H3, H4, Ertuğrulgazi, YHT, Pelitözü) yazarak uygun hattı filtreleyebilirsiniz.</p>
+                </div>
+
+                <div class="filter-bar">
+                    <input type="text" id="busSearch" placeholder="Hat kodu, yurt veya durak ara (örn: H3, H4, YHT, Pelitözü)...">
+                </div>
+
+                <div id="busList" class="card-grid"></div>
+            </section>
+
+            <!-- KYK YURTLARI -->
+            <section id="kyk" class="tab-section">
+                <div class="section-header">
+                    <h2>Bilecik KYK Yurtları</h2>
+                    <p>Yurtların oda kapasiteleri, banyo/tuvalet durumu, adres bilgileri ve ulaşım seçenekleri.</p>
+                </div>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-type="hepsi">Tümü</button>
+                    <button class="filter-btn" data-type="erkek">Erkek Yurtları</button>
+                    <button class="filter-btn" data-type="kiz">Kız Yurtları</button>
+                </div>
+
+                <div id="kykList" class="card-grid"></div>
+            </section>
+
+            <!-- KÜLTÜREL MEKANLAR -->
+            <section id="kulturel" class="tab-section">
+                <div class="section-header">
+                    <h2>Kültürel ve Tarihi Mekanlar</h2>
+                    <p>Osmanlı'nın doğduğu topraklarda mutlaka ziyaret edilmesi gereken noktalar.</p>
+                </div>
+
+                <div id="cultureList" class="card-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js" charset="UTF-8"></script>
+</body>
+</html>
