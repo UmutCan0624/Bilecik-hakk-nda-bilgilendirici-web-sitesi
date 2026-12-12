@@ -32,6 +32,23 @@ const otobusHatlari = [
         ekBilgi: "Önemli: Şeyh Edebali Erkek Öğrenci Yurduna giden tek otobüs hattıdır"
     },
     {
+        kod: "H5",
+        baslik: "Kayı Boyu Mh.(Aşağıköy) - Kapalı Pazar",
+        guzergah: "Kayı Boyu Mh., Kapalı Spor Salonu(TOKİ), Sosyal Konutlar,Güneş Toki Orta Durak, Güneş Toki Anayol, Toki Anayol, Şehir Mezarlığı, Karayolları, Bilecik Belediyesi, Milli Egemenlik Parkı, Kızılay(Merkez), Heykel(LCW), Şehitler Parkı, Tepebaşı,Özel İdare Kavşağı, Kapaşo Pazar ",
+        not: "",
+        ekBilgi: ""
+
+    },
+    {
+        kod: "H6",
+        baslik: "Cumhuriyet - Polis Okulu",
+        guzergah: "Cumhuriyet, Şadırvan, Ziraat Bankası, Park Taksi, Yıldız Ekmek, Dedeoğlu Cami, Sevgi Evleri, Beşiktaş Mahalle Muhtarlığı, Gül Sk., Gülnihal Sk.,15 Temmuz Şehitler Anadolu Lisesi, Fen Lisesi, Polis Okulu ",
+        not: "",
+        ekBilgi: ""
+
+    },
+
+    {
         kod: "H7",
         baslik: "Şehitler Parkı - Tepebaşı - Üniversite",
         guzergah: "Şehitler Parkı, Tepebaşı, Kongre Merkezi, Gençlik Merkezi, Küçük Sanayi, Polis Evi, Organize Sanayi, Hastane, Üniversite.",
@@ -70,9 +87,9 @@ const kykYurtlari = [
         ulasim: "H4 (Yurda giden tek otobüs hattı)",
         haritaArama: "Bilecik KYK Öğrenci Yurdu Bahçelievler Bilecik"
     },
-    {
+    
         
-    },
+    
     {
         ad: "Halime Hatun KYK Kız Öğrenci Yurdu",
         tur: "kiz",
